@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Fan Zone — newsletter, social, contact Formula 1 showcase." />
+    <title>Fan Zone — F1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader__inner">
+        <div class="page-loader__logo">F<span>1</span></div>
+        <div class="page-loader__bar"><div class="page-loader__bar-fill"></div></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo" aria-label="F1 Home">F<span>1</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="drivers.html">Drivers</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="circuits.html">Circuits</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="contact.html">Fan Zone</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <div class="container">
+          <p class="section__label reveal">Community</p>
+          <h1 class="page-hero__title reveal reveal-delay-1" data-split>Fan Zone</h1>
+          <p class="page-hero__lead reveal reveal-delay-2">
+            Newsletter drops, social orbit, and a direct line to the pit wall — this is a demo
+            experience; submissions do not reach a real team.
+          </p>
+        </div>
+      </header>
+
+      <section class="section container" style="padding-top: 0">
+        <div class="form-grid">
+          <div class="glass reveal card-tilt" style="padding: clamp(2rem, 4vw, 3rem)" id="newsletter">
+            <p class="section__label">Stay charged</p>
+            <h2 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.5rem)">Newsletter</h2>
+            <p class="section__lead" style="max-width: none; margin-bottom: 1.5rem">
+              Curated stories, calendar reminders, and wallpaper-grade photography — weekly when the
+              lights are on.
+            </p>
+            <form data-newsletter>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" type="email" name="email" placeholder="you@example.com" required />
+              </div>
+              <button class="btn btn--primary" type="submit">Subscribe</button>
+            </form>
+            <div class="mt-3">
+              <p class="section__label">Social</p>
+              <div class="social-links">
+                <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">IG</a>
+                <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">YT</a>
+                <a href="https://www.x.com" target="_blank" rel="noopener noreferrer">X</a>
+                <a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">TT</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass reveal reveal-delay-1 card-tilt" style="padding: clamp(2rem, 4vw, 3rem)">
+            <p class="section__label">Pit wall</p>
+            <h2 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.5rem)">Contact</h2>
+            <p class="section__lead" style="max-width: none; margin-bottom: 1.5rem">
+              Partnerships, press, or pure fan mail — send a signal. Demo form only.
+            </p>
+            <form data-contact-form>
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" type="text" name="name" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="cemail">Email</label>
+                <input id="cemail" type="email" name="cemail" required autocomplete="email" />
+              </div>
+              <div class="form-field">
+                <label for="msg">Message</label>
+                <textarea id="msg" name="msg" rows="5" required></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit">Send message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <div class="site-footer__brand">F<span>1</span></div>
+            <p class="site-footer__copy">A cinematic showcase experience. Not affiliated with Formula 1®.</p>
+          </div>
+          <div>
+            <h4>Series</h4>
+            <ul>
+              <li><a href="calendar.html">Calendar</a></li>
+              <li><a href="circuits.html">Circuits</a></li>
+              <li><a href="teams.html">Teams</a></li>
+              <li><a href="drivers.html">Drivers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Universe</h4>
+            <ul>
+              <li><a href="technology.html">Technology</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="history.html">History</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="contact.html">Fan Zone</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© 2026 F1 Showcase</span>
+          <span>Designed for speed</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

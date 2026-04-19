@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Formula 1 technology — aero, power units, tyres, and innovation." />
+    <title>Technology — F1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader__inner">
+        <div class="page-loader__logo">F<span>1</span></div>
+        <div class="page-loader__bar"><div class="page-loader__bar-fill"></div></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo" aria-label="F1 Home">F<span>1</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="drivers.html">Drivers</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="circuits.html">Circuits</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="contact.html">Fan Zone</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <div class="container">
+          <p class="section__label reveal">Engineering</p>
+          <h1 class="page-hero__title reveal reveal-delay-1" data-split>Cars &amp; Science</h1>
+          <p class="page-hero__lead reveal reveal-delay-2">
+            Aerodynamic obsession, hybrid heartbeats, and rubber chemistry — presented in 3D-inspired
+            showcase panels you can almost touch.
+          </p>
+        </div>
+      </header>
+
+      <section class="section container parallax-band" style="padding-top: 0" data-parallax-band="0.05">
+        <div class="tech-showcase">
+          <article class="tech-panel reveal card-tilt">
+            <div>
+              <p class="section__label">Aerodynamics</p>
+              <h2 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.75rem)">
+                Vortices by design
+              </h2>
+              <p class="section__lead" style="max-width: none">
+                Front wing Y250, floor edges, coke-bottle waist, and beam wing — each surface trades
+                drag for downforce while feeding the diffuser’s appetite for clean air. CFD iterations
+                number in the tens of thousands per season.
+              </p>
+              <ul class="mt-2" style="color: var(--text-muted); font-size: 0.9rem; line-height: 2">
+                <li>— Wake management for following cars (regulatory era)</li>
+                <li>— Ride height sensitivity &amp; porpoising mitigation</li>
+                <li>— Drag reduction vs. cornering platform</li>
+              </ul>
+            </div>
+            <div
+              class="tech-panel__visual tech-panel__visual--photo"
+              data-parallax="0.04"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/2024_McLaren_MCL38_Lando_Norris_F1.jpg/1200px-2024_McLaren_MCL38_Lando_Norris_F1.jpg);
+              "
+            >
+              <div class="tech-panel__visual-inner">AERO</div>
+            </div>
+          </article>
+
+          <article class="tech-panel reveal reveal-delay-1 card-tilt">
+            <div>
+              <p class="section__label">Power unit</p>
+              <h2 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.75rem)">
+                ICE + MGU-K + hybrid battery
+              </h2>
+              <p class="section__lead" style="max-width: none">
+                1.6L V6 turbo, fuel-flow limited, energy recovery that transforms braking into
+                deployable electrical boost — each lap is a trade between harvest, deployment, and
+                thermal headroom.
+              </p>
+              <div class="stat-row" style="margin-top: 1.5rem">
+                <div class="stat-box">
+                  <div class="stat-box__num"><span data-counter="15000">0</span></div>
+                  <div class="stat-box__label">RPM limit</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-box__num"><span data-counter="4">0</span></div>
+                  <div class="stat-box__label">Motor systems</div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="tech-panel__visual tech-panel__visual--photo"
+              data-parallax="0.04"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg/1200px-Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg);
+              "
+            >
+              <div class="tech-panel__visual-inner">ICE</div>
+            </div>
+          </article>
+
+          <article class="tech-panel reveal reveal-delay-2 card-tilt">
+            <div>
+              <p class="section__label">Tyre strategy</p>
+              <h2 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.75rem)">
+                Chemistry at the limit
+              </h2>
+              <p class="section__lead" style="max-width: none">
+                Soft, medium, hard — not labels but windows of grip. Thermal management through
+                out-laps, undercuts, and two-stop gambits turns pit wall into a trading floor of risk.
+              </p>
+              <p class="section__lead mt-1" style="max-width: none; font-size: 0.875rem">
+                Degradation curves, graining, blistering — spoken in the same breath as sector purples
+                and safety cars.
+              </p>
+            </div>
+            <div
+              class="tech-panel__visual tech-panel__visual--photo"
+              data-parallax="0.04"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Pirelli_Tyre_Sets_at_Formula_1_Exhibition%2C_London_02.jpg/1200px-Pirelli_Tyre_Sets_at_Formula_1_Exhibition%2C_London_02.jpg);
+              "
+            >
+              <div class="tech-panel__visual-inner">C3</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container">
+        <p class="section__label reveal">Innovation</p>
+        <h2 class="section__title reveal reveal-delay-1">Timeline</h2>
+        <p class="section__lead reveal reveal-delay-2 mb-2">
+          Landmarks that redefined what a Grand Prix car could be.
+        </p>
+        <div class="glass timeline" style="padding: 2rem 2rem 0; border-radius: var(--radius-xl)">
+          <div class="timeline-item reveal">
+            <div class="timeline-item__year">1978</div>
+            <h3 class="timeline-item__title">Ground effect</h3>
+            <p class="timeline-item__text">
+              Venturi tunnels suction the car to the road — downforce without the drag penalty of
+              enormous wings.
+            </p>
+          </div>
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-item__year">1998</div>
+            <h3 class="timeline-item__title">Narrow track + grooved tyres</h3>
+            <p class="timeline-item__text">
+              Regulatory response to speed — packaging wars begin in earnest as cars shrink in width.
+            </p>
+          </div>
+          <div class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-item__year">2014</div>
+            <h3 class="timeline-item__title">Hybrid V6 era</h3>
+            <p class="timeline-item__text">
+              Thermal efficiency becomes a performance metric — power units as complete energy systems.
+            </p>
+          </div>
+          <div class="timeline-item reveal reveal-delay-3">
+            <div class="timeline-item__year">2022</div>
+            <h3 class="timeline-item__title">Ground effect returns</h3>
+            <p class="timeline-item__text">
+              Venturi floors and simplified wings — designed to allow closer racing without losing the
+              spectacle of speed.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <div class="site-footer__brand">F<span>1</span></div>
+            <p class="site-footer__copy">A cinematic showcase experience. Not affiliated with Formula 1®.</p>
+          </div>
+          <div>
+            <h4>Series</h4>
+            <ul>
+              <li><a href="calendar.html">Calendar</a></li>
+              <li><a href="circuits.html">Circuits</a></li>
+              <li><a href="teams.html">Teams</a></li>
+              <li><a href="drivers.html">Drivers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Universe</h4>
+            <ul>
+              <li><a href="technology.html">Technology</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="history.html">History</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="contact.html">Fan Zone</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© 2026 F1 Showcase</span>
+          <span>Designed for speed</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Every Formula 1 team — history, titles, drivers, and machine." />
+    <title>Teams — F1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader__inner">
+        <div class="page-loader__logo">F<span>1</span></div>
+        <div class="page-loader__bar"><div class="page-loader__bar-fill"></div></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo" aria-label="F1 Home">F<span>1</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="drivers.html">Drivers</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="circuits.html">Circuits</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="contact.html">Fan Zone</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <header class="page-hero">
+        <div class="container">
+          <p class="section__label reveal">Constructors</p>
+          <h1 class="page-hero__title reveal reveal-delay-1" data-split>The Grid</h1>
+          <p class="page-hero__lead reveal reveal-delay-2">
+            Ten teams. Twenty cars. One championship. Hover each card to reveal lineage, hardware,
+            and the humans behind the wheel.
+          </p>
+        </div>
+      </header>
+
+      <section class="section container" style="padding-top: 0">
+        <div class="team-grid">
+          <!-- Ferrari -->
+          <article class="team-card card-tilt reveal">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #e10600, #ff2800)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/FIA_F1_Austria_2024_Nr._55_Sainz.jpg/1280px-FIA_F1_Austria_2024_Nr._55_Sainz.jpg"
+                alt="Ferrari SF-24 on track at the Red Bull Ring"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #ff2800">SF</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Ferrari</h2>
+              <p class="team-card__hq">Maranello, Italy · Est. 1950</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="16">0</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="243">0</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="242">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                The scarlet standard of Grand Prix racing — passion forged into carbon, V6 hybrid
+                heart, and an unbroken lineage from Ascari to today.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Charles Leclerc, Lewis
+                  Hamilton
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> SF-26 (illustrative)<br />
+                  <strong>Power unit</strong> Ferrari 066/15 · 15,000 rpm limited<br />
+                  <strong>Aero philosophy</strong> High downforce efficiency, aggressive rake
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Mercedes -->
+          <article class="team-card card-tilt reveal reveal-delay-1">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #00d2be, #27f4d2)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/2024_British_Grand_Prix%2C_Russell_%287%29.jpg/1280px-2024_British_Grand_Prix%2C_Russell_%287%29.jpg"
+                alt="Mercedes W15 at the 2024 British Grand Prix"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #00d2be">MB</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Mercedes</h2>
+              <p class="team-card__hq">Brackley, UK · Silver Arrows</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="8">0</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="125">0</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="136">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                Hybrid-era architects — relentless optimization, dyno culture, and race operations
+                tuned like a Swiss chronograph.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · George Russell,
+                  Kimi Antonelli
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> F1 W16<br />
+                  <strong>Power unit</strong> Mercedes-AMG HPP<br />
+                  <strong>Signature</strong> Long-wheelbase stability, straight-line efficiency
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Red Bull -->
+          <article class="team-card card-tilt reveal reveal-delay-2">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #1e41ff, #ff8000)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg/1280px-Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg"
+                alt="Red Bull Racing RB20 show car"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #ff8000">RBR</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Red Bull Racing</h2>
+              <p class="team-card__hq">Milton Keynes, UK</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="6">0</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="118">0</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="105">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                Adrian Newey DNA — aggressive packaging, high-rake aero, and a culture that rewards
+                creative risk on tight development cycles.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Max Verstappen, Isack
+                  Hadjar
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> RB22<br />
+                  <strong>Power unit</strong> Honda RBPT / Red Bull Ford (from 2026)<br />
+                  <strong>Edge</strong> Mechanical grip, DRS efficiency, ruthless aero iterations
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- McLaren -->
+          <article class="team-card card-tilt reveal">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #ff8000, #87ceeb)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/2024_McLaren_MCL38_Lando_Norris_F1.jpg/1280px-2024_McLaren_MCL38_Lando_Norris_F1.jpg"
+                alt="McLaren MCL38 race car"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #ff8000">MC</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">McLaren</h2>
+              <p class="team-card__hq">Woking, UK · Papaya legacy</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="8">0</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="183">0</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="156">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                From Bruce McLaren’s workshop to modern wind tunnels — innovation with unmistakable
+                papaya spirit.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Lando Norris, Oscar
+                  Piastri
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> MCL40<br />
+                  <strong>Power unit</strong> Mercedes-AMG<br />
+                  <strong>Focus</strong> Cornering balance, tyre warm-up windows
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Aston Martin -->
+          <article class="team-card card-tilt reveal reveal-delay-1">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #006f62, #cedc00)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/FIA_F1_Austria_2024_Nr._18_Stroll.jpg/1280px-FIA_F1_Austria_2024_Nr._18_Stroll.jpg"
+                alt="Aston Martin AMR24 on track"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #006f62">AM</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Aston Martin</h2>
+              <p class="team-card__hq">Silverstone, UK</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val">—</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="1">0</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="3">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                British racing green reborn — luxury performance brand meets Grand Prix intensity at
+                the home of speed.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Fernando Alonso,
+                  Lance Stroll
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> AMR26<br />
+                  <strong>Power unit</strong> Mercedes-AMG<br />
+                  <strong>Identity</strong> Low-speed traction, braking stability
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Alpine -->
+          <article class="team-card card-tilt reveal reveal-delay-2">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #0090ff, #ff87bc)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/FIA_F1_Austria_2024_Nr._10_Gasly.jpg/1280px-FIA_F1_Austria_2024_Nr._10_Gasly.jpg"
+                alt="Alpine A524 race car"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #0090ff">AL</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Alpine</h2>
+              <p class="team-card__hq">Enstone, UK · Viry-Châtillon, FR</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="2">0</div>
+                  <div class="team-stat__lbl">Titles*</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="21">0</div>
+                  <div class="team-stat__lbl">Wins*</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="20">0</div>
+                  <div class="team-stat__lbl">Poles*</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.75rem; max-width: none; margin-bottom: 0.5rem; color: var(--text-muted)">
+                *As Benetton / Renault lineage
+              </p>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                French engineering flair — chassis and power unit under one constellation, chasing
+                consistent points and podiums.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Pierre Gasly, Franco
+                  Colapinto
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> A526<br />
+                  <strong>Power unit</strong> Mercedes-AMG HPP (customer)<br />
+                  <strong>Target</strong> Ride quality, kerb handling, tyre window discipline
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Williams -->
+          <article class="team-card card-tilt reveal">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #005aff, #00a0ff)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FIA_F1_Austria_2024_Nr._23_Albon_%28side%29.jpg/1280px-FIA_F1_Austria_2024_Nr._23_Albon_%28side%29.jpg"
+                alt="Williams FW46 race car"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #00a0ff">FW</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Williams</h2>
+              <p class="team-card__hq">Grove, UK</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="9">0</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="114">0</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="128">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                Independent spirit — the team that helped define the sport’s modern era, rebuilding
+                with clarity and courage.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Alexander Albon,
+                  Carlos Sainz Jr.
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> FW48<br />
+                  <strong>Power unit</strong> Mercedes-AMG<br />
+                  <strong>Ethos</strong> Straight-line speed DNA
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Haas -->
+          <article class="team-card card-tilt reveal reveal-delay-1">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #ffffff, #e10600)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/FIA_F1_Austria_2024_Nr._27_H%C3%BClkenberg.jpg/1280px-FIA_F1_Austria_2024_Nr._27_H%C3%BClkenberg.jpg"
+                alt="Haas VF-24 race car"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #fff">H</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Haas</h2>
+              <p class="team-card__hq">Kannapolis, USA · Banbury, UK</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val">—</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val">—</div>
+                  <div class="team-stat__lbl">Wins</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="1">0</div>
+                  <div class="team-stat__lbl">Poles</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                American ambition on European soil — lean structure, aggressive learning cycles, and
+                pure underdog hunger.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Esteban Ocon, Oliver
+                  Bearman
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> VF-26<br />
+                  <strong>Power unit</strong> Ferrari<br />
+                  <strong>Model</strong> Strategic partnerships, cost discipline
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- RB -->
+          <article class="team-card card-tilt reveal reveal-delay-2">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #4699ff, #ffffff)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/FIA_F1_Austria_2024_Nr._3_Ricciardo_%28side%29.jpg/1280px-FIA_F1_Austria_2024_Nr._3_Ricciardo_%28side%29.jpg"
+                alt="RB F1 Team car on track"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #4699ff">RB</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">RB</h2>
+              <p class="team-card__hq">Faenza, Italy · Racing Bulls GmbH</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="2">0</div>
+                  <div class="team-stat__lbl">Titles*</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="3">0</div>
+                  <div class="team-stat__lbl">Wins*</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="4">0</div>
+                  <div class="team-stat__lbl">Poles*</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.75rem; max-width: none; margin-bottom: 0.5rem; color: var(--text-muted)">
+                *AlphaTauri / Visa Cash App RB era milestones (illustrative)
+              </p>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                Red Bull’s Italian atelier — junior pipeline, tight aero loops, and fearless rookies
+                hunting Q3.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Liam Lawson, Arvid
+                  Lindblad
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> VCARB 02<br />
+                  <strong>Power unit</strong> Honda RBPT / Red Bull Ford<br />
+                  <strong>Vibe</strong> Agile, compact packaging — junior pipeline to Milton Keynes
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sauber -->
+          <article class="team-card card-tilt reveal">
+            <span class="team-card__accent" style="background: linear-gradient(90deg, #00ff88, #0b0b0b)"></span>
+            <div class="team-card__hero">
+              <img
+                class="lazy"
+                width="1280"
+                height="720"
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Zhou_Guanyu_on_track%2C_Singapore_Grand_Prix_2024.jpg/1280px-Zhou_Guanyu_on_track%2C_Singapore_Grand_Prix_2024.jpg"
+                alt="Sauber F1 Team car on track"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="team-card__logo" style="color: #00ff88">SB</div>
+            <div class="team-card__body">
+              <h2 class="team-card__name">Sauber</h2>
+              <p class="team-card__hq">Hinwil, Switzerland</p>
+              <div class="team-card__stats">
+                <div class="team-stat">
+                  <div class="team-stat__val">—</div>
+                  <div class="team-stat__lbl">Titles</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="1">0</div>
+                  <div class="team-stat__lbl">Win</div>
+                </div>
+                <div class="team-stat">
+                  <div class="team-stat__val" data-counter="1">0</div>
+                  <div class="team-stat__lbl">Pole</div>
+                </div>
+              </div>
+              <p class="section__lead" style="font-size: 0.9rem; max-width: none; margin-bottom: 1rem">
+                Swiss precision meets motorsport romance — the Hinwil factory: wind tunnel cathedral
+                and carbon loom.
+              </p>
+              <div class="team-card__reveal">
+                <div class="team-card__drivers">
+                  <strong style="color: var(--text-primary)">Drivers</strong> · Gabriel Bortoleto,
+                  Nico Hülkenberg
+                </div>
+                <p class="team-card__specs">
+                  <strong>Chassis</strong> C46<br />
+                  <strong>Power unit</strong> Ferrari<br />
+                  <strong>Focus</strong> Development slope, operational excellence
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <div class="site-footer__brand">F<span>1</span></div>
+            <p class="site-footer__copy">
+              A cinematic showcase experience. Not affiliated with Formula 1® or the FIA.
+            </p>
+          </div>
+          <div>
+            <h4>Series</h4>
+            <ul>
+              <li><a href="calendar.html">Calendar</a></li>
+              <li><a href="circuits.html">Circuits</a></li>
+              <li><a href="teams.html">Teams</a></li>
+              <li><a href="drivers.html">Drivers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Universe</h4>
+            <ul>
+              <li><a href="technology.html">Technology</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="history.html">History</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="contact.html">Fan Zone</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© 2026 F1 Showcase</span>
+          <span>Designed for speed</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

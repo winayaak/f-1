@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="The ultimate Formula 1 experience — season, teams, drivers, and technology." />
+    <title>F1 — Official Experience</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader__inner">
+        <div class="page-loader__logo">F<span>1</span></div>
+        <div class="page-loader__bar"><div class="page-loader__bar-fill"></div></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo" aria-label="F1 Home">F<span>1</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="drivers.html">Drivers</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="circuits.html">Circuits</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="contact.html">Fan Zone</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero__media" aria-hidden="true">
+          <div class="hero__slideshow" data-hero-slideshow>
+            <div
+              class="hero__slide is-active"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg/1920px-Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg);
+              "
+            ></div>
+            <div
+              class="hero__slide"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/2024_British_Grand_Prix%2C_Russell_%283%29.jpg/1920px-2024_British_Grand_Prix%2C_Russell_%283%29.jpg);
+              "
+            ></div>
+            <div
+              class="hero__slide"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Autodromo_Nazionale_Monza%2C_April_22%2C_2018_SkySat.jpg/1920px-Autodromo_Nazionale_Monza%2C_April_22%2C_2018_SkySat.jpg);
+              "
+            ></div>
+            <div
+              class="hero__slide"
+              style="
+                background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/2024_British_Grand_Prix%2C_noria.jpg/1920px-2024_British_Grand_Prix%2C_noria.jpg);
+              "
+            ></div>
+          </div>
+          <div class="hero__speed" aria-hidden="true"></div>
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="hero__content" data-parallax="0.08">
+          <p class="hero__eyebrow">2026 World Championship</p>
+          <h1 class="hero__title"><span data-split>Velocity Unleashed</span></h1>
+          <p class="hero__subtitle">
+            Precision engineering, human courage, and milliseconds that define legends. Enter the
+            pinnacle of motorsport.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="calendar.html">Next Race</a>
+            <a class="btn btn--ghost" href="#story">Discover</a>
+          </div>
+
+          <div class="car-reveal" aria-hidden="true">
+            <div class="car-reveal__glow"></div>
+            <div class="car-reveal__silhouette">
+              <svg viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg" fill="none">
+                <defs>
+                  <linearGradient id="carGrad" x1="0" y1="0" x2="800" y2="0">
+                    <stop offset="0%" stop-color="#e10600" />
+                    <stop offset="50%" stop-color="#ffffff" />
+                    <stop offset="100%" stop-color="#00d4ff" />
+                  </linearGradient>
+                </defs>
+                <path
+                  fill="url(#carGrad)"
+                  opacity="0.95"
+                  d="M760 95c-20-8-55-12-95-10l-35-42H280l-48 38c-40 2-85 8-110 18-25 10-45 28-52 48-5 14-3 28 8 38 12 10 32 14 52 12l18-2 12 8h420l28-8c18 2 38 0 55-6 22-8 38-24 42-42 4-18-2-36-18-44zM180 108c-8 0-14-6-12-14 2-8 10-14 22-16l-6 30h-4zm520 2l-380 4 30-28h330l20 24z"
+                />
+                <ellipse cx="200" cy="150" rx="28" ry="28" fill="#1a1a1e" stroke="#00d4ff" stroke-width="3" />
+                <ellipse cx="620" cy="150" rx="28" ry="28" fill="#1a1a1e" stroke="#e10600" stroke-width="3" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="countdown">
+        <p class="section__label reveal">Grand Prix</p>
+        <h2 class="section__title reveal reveal-delay-1">Next lights out</h2>
+        <p class="section__lead reveal reveal-delay-2 mb-2">
+          Imola · Emilia-Romagna · Sunday 14:00 CET — The temple of speed awaits.
+        </p>
+        <div
+          class="glass countdown-block reveal reveal-delay-3"
+          style="padding: 2rem"
+          data-countdown="2026-05-03T12:00:00Z"
+        >
+          <div class="countdown-unit">
+            <div class="countdown-unit__value" data-cd-days>00</div>
+            <div class="countdown-unit__label">Days</div>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-unit__value" data-cd-hours>00</div>
+            <div class="countdown-unit__label">Hours</div>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-unit__value" data-cd-minutes>00</div>
+            <div class="countdown-unit__label">Minutes</div>
+          </div>
+          <div class="countdown-unit">
+            <div class="countdown-unit__value" data-cd-seconds>00</div>
+            <div class="countdown-unit__label">Seconds</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section legendary-circuits" id="legendary-circuits" aria-labelledby="legendary-title">
+        <div class="legendary-circuits__bg" aria-hidden="true"></div>
+        <div class="container">
+          <p class="section__label reveal">Premium</p>
+          <h2 id="legendary-title" class="section__title reveal reveal-delay-1">Legendary Circuits</h2>
+          <p class="section__lead reveal reveal-delay-2 mb-2">
+            Ten temples of speed — real photography, track silhouettes, and the corners that define
+            racing folklore. Tap through to the full circuits atlas.
+          </p>
+          <div class="legendary-grid">
+            <article class="legendary-card card-tilt reveal">
+              <a class="legendary-card__link" href="circuits.html#monaco" aria-label="Monaco — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Hamilton_-_2016_Monaco_GP_02.jpg/800px-Hamilton_-_2016_Monaco_GP_02.jpg"
+                  alt="Monaco Grand Prix on the harbour circuit"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/5/56/Circuit_Monaco.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇲🇨</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Monaco</h3>
+                <p>Monte Carlo</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>3.337 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>78</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1950</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Sainte Dévote</span>
+                  <span class="circuit-pill">Casino</span>
+                  <span class="circuit-pill">Tunnel</span>
+                  <span class="circuit-pill">Piscine</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-1">
+              <a class="legendary-card__link" href="circuits.html#silverstone" aria-label="Silverstone — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/2024_British_Grand_Prix%2C_Russell_%283%29.jpg/800px-2024_British_Grand_Prix%2C_Russell_%283%29.jpg"
+                  alt="Silverstone Grand Prix racing"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Circuit_Silverstone.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇬🇧</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Silverstone</h3>
+                <p>United Kingdom</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>5.891 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>52</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1950</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Copse</span>
+                  <span class="circuit-pill">Maggotts–Becketts</span>
+                  <span class="circuit-pill">Stowe</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-2">
+              <a class="legendary-card__link" href="circuits.html#monza" aria-label="Monza — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Autodromo_Nazionale_Monza%2C_April_22%2C_2018_SkySat.jpg/800px-Autodromo_Nazionale_Monza%2C_April_22%2C_2018_SkySat.jpg"
+                  alt="Autodromo Nazionale Monza aerial view"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/5/56/Circuit_Monza.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇮🇹</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Monza</h3>
+                <p>Italy</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>5.793 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>53</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1950</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Rettifilo</span>
+                  <span class="circuit-pill">Curva Grande</span>
+                  <span class="circuit-pill">Parabolica</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-3">
+              <a class="legendary-card__link" href="circuits.html#spa" aria-label="Spa — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Spa-Francorchamps%2C_July_14%2C_2017_SkySat_%28cropped%29.jpg/800px-Spa-Francorchamps%2C_July_14%2C_2017_SkySat_%28cropped%29.jpg"
+                  alt="Spa-Francorchamps circuit aerial"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/c/cf/F1_circuits_2014-2018_-_Circuit_de_Spa-Francorchamps_%28version_2%29.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇧🇪</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Spa-Francorchamps</h3>
+                <p>Belgium</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>7.004 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>44</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1950</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Eau Rouge</span>
+                  <span class="circuit-pill">Raidillon</span>
+                  <span class="circuit-pill">Blanchimont</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal">
+              <a class="legendary-card__link" href="circuits.html#suzuka" aria-label="Suzuka — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Suzuka_Circuit%2C_April_22%2C_2018_SkySat_%28cropped%29.jpg/800px-Suzuka_Circuit%2C_April_22%2C_2018_SkySat_%28cropped%29.jpg"
+                  alt="Suzuka circuit aerial"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/3/32/2022_F1_CourseLayout_Japan.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇯🇵</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Suzuka</h3>
+                <p>Japan</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>5.807 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>53</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1987</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">S curves</span>
+                  <span class="circuit-pill">130R</span>
+                  <span class="circuit-pill">Spoon</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-1">
+              <a class="legendary-card__link" href="circuits.html#interlagos" aria-label="Interlagos — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Interlagos%2C_July_22%2C_2017_SkySat_%28cropped%29.jpg/800px-Interlagos%2C_July_22%2C_2017_SkySat_%28cropped%29.jpg"
+                  alt="Interlagos circuit aerial"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/5/5f/F1_circuits_2014-2018_-_Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace_%28version_2%29.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇧🇷</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Interlagos</h3>
+                <p>Brazil</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>4.309 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>71</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1973</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Senna S</span>
+                  <span class="circuit-pill">Descida do Lago</span>
+                  <span class="circuit-pill">Juncao</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-2">
+              <a class="legendary-card__link" href="circuits.html#bahrain" aria-label="Bahrain — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Bahrain_International_Circuit%2C_April_22%2C_2018_SkySat_%28cropped%29.jpg/800px-Bahrain_International_Circuit%2C_April_22%2C_2018_SkySat_%28cropped%29.jpg"
+                  alt="Bahrain International Circuit aerial"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Circuit_Bahrain.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇧🇭</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Bahrain</h3>
+                <p>Sakhir</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>5.412 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>57</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>2004</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">T1 complex</span>
+                  <span class="circuit-pill">T4 hairpin</span>
+                  <span class="circuit-pill">Sakhir straight</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-3">
+              <a class="legendary-card__link" href="circuits.html#singapore" aria-label="Singapore — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/2014_Singapore_FP2_Kimi_Raikkonen.jpg/800px-2014_Singapore_FP2_Kimi_Raikkonen.jpg"
+                  alt="Singapore Marina Bay street circuit at night"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Marina_Bay_circuit_2023.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇸🇬</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Singapore</h3>
+                <p>Marina Bay</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>4.928 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>62</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>2008</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Anderson Bridge</span>
+                  <span class="circuit-pill">Esplanade</span>
+                  <span class="circuit-pill">Bayfront</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal">
+              <a class="legendary-card__link" href="circuits.html#abu-dhabi" aria-label="Yas Marina — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Yas_Marina_Circuit%2C_April_22%2C_2018_SkySat_%28cropped%29.jpg/800px-Yas_Marina_Circuit%2C_April_22%2C_2018_SkySat_%28cropped%29.jpg"
+                  alt="Yas Marina Circuit aerial"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/8/87/Yas_Marina_Circuit_2021_new_Formula_One_layout_proposal_08_07_2021.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇦🇪</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Abu Dhabi</h3>
+                <p>Yas Island</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>5.281 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>58</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>2009</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Hotel bridge</span>
+                  <span class="circuit-pill">Marina</span>
+                  <span class="circuit-pill">W complex</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="legendary-card card-tilt reveal reveal-delay-1">
+              <a class="legendary-card__link" href="circuits.html#imola" aria-label="Imola — open circuits briefing"></a>
+              <div class="legendary-card__media">
+                <img
+                  class="legendary-card__photo lazy"
+                  width="800"
+                  height="500"
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Autodromo_Internazionale_Enzo_e_Dino_Ferrari_Imola.jpg/800px-Autodromo_Internazionale_Enzo_e_Dino_Ferrari_Imola.jpg"
+                  alt="Autodromo Enzo e Dino Ferrari Imola"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="legendary-card__map">
+                  <img
+                    width="200"
+                    height="120"
+                    src="https://upload.wikimedia.org/wikipedia/commons/b/b9/2022_F1_CourseLayout_Imola.svg"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="legendary-card__flag" aria-hidden="true">🇮🇹</span>
+              </div>
+              <div class="legendary-card__body">
+                <h3>Imola</h3>
+                <p>Emilia-Romagna</p>
+                <dl class="legendary-card__stats">
+                  <div>
+                    <dt>Length</dt>
+                    <dd>4.909 km</dd>
+                  </div>
+                  <div>
+                    <dt>Laps</dt>
+                    <dd>63</dd>
+                  </div>
+                  <div>
+                    <dt>First GP</dt>
+                    <dd>1980</dd>
+                  </div>
+                </dl>
+                <div class="legendary-card__corners">
+                  <span class="circuit-pill">Tamburello</span>
+                  <span class="circuit-pill">Rivazza</span>
+                  <span class="circuit-pill">Acque Minerali</span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="text-center mt-3 reveal">
+            <a class="btn btn--primary" href="circuits.html">Open full circuits atlas</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="section container" id="featured">
+        <p class="section__label reveal">Grid</p>
+        <h2 class="section__title reveal reveal-delay-1">Featured teams &amp; drivers</h2>
+        <p class="section__lead reveal reveal-delay-2 mb-2">
+          The constructors who chase thousandths — and the athletes who dare the limit.
+        </p>
+        <div class="feature-grid">
+          <article class="feature-card card-tilt reveal">
+            <img
+              class="feature-card__img lazy"
+              width="1200"
+              height="800"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/FIA_F1_Austria_2024_Nr._55_Sainz.jpg/1200px-FIA_F1_Austria_2024_Nr._55_Sainz.jpg"
+              alt="Ferrari SF-24 race car"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="feature-card__body">
+              <p class="feature-card__tag">Scuderia</p>
+              <h3 class="feature-card__title">Ferrari</h3>
+              <p class="feature-card__meta">Maranello · 16 Constructors' titles</p>
+            </div>
+          </article>
+          <article class="feature-card card-tilt reveal reveal-delay-1">
+            <img
+              class="feature-card__img lazy"
+              width="1200"
+              height="800"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg/1200px-Max_Verstappen_2024_F1_Red_Bull_RB20_Honda_RACING_Gallery_Suzuka.jpg"
+              alt="Red Bull Racing RB20"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="feature-card__body">
+              <p class="feature-card__tag">Oracle</p>
+              <h3 class="feature-card__title">Red Bull Racing</h3>
+              <p class="feature-card__meta">Milton Keynes · Aero mastery</p>
+            </div>
+          </article>
+          <article class="feature-card card-tilt reveal reveal-delay-2">
+            <img
+              class="feature-card__img lazy"
+              width="1200"
+              height="800"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/FIA_F1_Austria_2021_Post_Qualifying_Scene_Lando_Norris_2_%28cropped%29.jpg/1200px-FIA_F1_Austria_2021_Post_Qualifying_Scene_Lando_Norris_2_%28cropped%29.jpg"
+              alt="Lando Norris in McLaren race suit"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="feature-card__body">
+              <p class="feature-card__tag">Driver</p>
+              <h3 class="feature-card__title">The cockpit</h3>
+              <p class="feature-card__meta">Where instinct meets telemetry</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section parallax-band" id="story" data-parallax-band="0.06">
+        <div class="container">
+          <p class="section__label reveal">Season</p>
+          <h2 class="section__title reveal reveal-delay-1">Highlights in motion</h2>
+        </div>
+        <div class="container" style="margin-top: 3rem">
+          <div class="glass" style="padding: clamp(2rem, 5vw, 4rem); border-radius: var(--radius-xl)">
+            <div style="display: grid; gap: 3rem">
+              <div class="reveal">
+                <h3 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.5rem)">01 — Night runs</h3>
+                <p class="section__lead" style="max-width: none">
+                  Under sodium and neon, rubber finds grip where there should be none. Street circuits
+                  rewrite the physics of commitment.
+                </p>
+              </div>
+              <div class="reveal reveal-delay-1">
+                <h3 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.5rem)">02 — Rain lines</h3>
+                <p class="section__lead" style="max-width: none">
+                  Spray becomes a wall. Vision narrows to intuition. The brave stay flat where others
+                  breathe.
+                </p>
+              </div>
+              <div class="reveal reveal-delay-2">
+                <h3 class="section__title" style="font-size: clamp(1.75rem, 4vw, 2.5rem)">03 — Last lap</h3>
+                <p class="section__lead" style="max-width: none">
+                  Energy deployment, wing angle, tire grain — orchestrated chaos resolved in one
+                  decisive straight.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container text-center">
+        <p class="section__label reveal">By the numbers</p>
+        <div class="stat-row reveal">
+          <div class="stat-box card-tilt">
+            <div class="stat-box__num"><span data-counter="24">0</span></div>
+            <div class="stat-box__label">Races · 2026</div>
+          </div>
+          <div class="stat-box card-tilt">
+            <div class="stat-box__num"><span data-counter="10">0</span></div>
+            <div class="stat-box__label">Teams</div>
+          </div>
+          <div class="stat-box card-tilt">
+            <div class="stat-box__num"><span data-counter="1000" data-counter-suffix="+">0</span></div>
+            <div class="stat-box__label">Horsepower hybrid</div>
+          </div>
+          <div class="stat-box card-tilt">
+            <div class="stat-box__num"><span data-counter="372" data-counter-suffix=" km/h">0</span></div>
+            <div class="stat-box__label">Top speed · slipstream</div>
+          </div>
+        </div>
+        <a class="btn btn--primary mt-3" href="teams.html">Explore the grid</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <div class="site-footer__brand">F<span>1</span></div>
+            <p class="site-footer__copy">
+              A cinematic showcase experience. Not affiliated with Formula 1® or the FIA. For
+              demonstration purposes.
+            </p>
+          </div>
+          <div>
+            <h4>Series</h4>
+            <ul>
+              <li><a href="calendar.html">Calendar</a></li>
+              <li><a href="circuits.html">Circuits</a></li>
+              <li><a href="teams.html">Teams</a></li>
+              <li><a href="drivers.html">Drivers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Universe</h4>
+            <ul>
+              <li><a href="technology.html">Technology</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="history.html">History</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="contact.html">Fan Zone</a></li>
+              <li><a href="contact.html#newsletter">Newsletter</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© 2026 F1 Showcase</span>
+          <span>Designed for speed</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

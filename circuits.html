@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Formula 1 circuits — layouts, lap records, overtaking zones, and race-weekend atmosphere."
+    />
+    <title>Circuits — F1</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader__inner">
+        <div class="page-loader__logo">F<span>1</span></div>
+        <div class="page-loader__bar"><div class="page-loader__bar-fill"></div></div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a href="index.html" class="logo" aria-label="F1 Home">F<span>1</span></a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Primary">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="drivers.html">Drivers</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="circuits.html">Circuits</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="history.html">History</a></li>
+            <li><a href="contact.html">Fan Zone</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="circuits-page" data-circuits-root>
+      <section class="circuits-hero" aria-labelledby="circuits-hero-title">
+        <div class="circuits-hero__parallax" aria-hidden="true">
+          <div
+            class="circuits-hero__layer circuits-hero__layer--1"
+            data-parallax-band="0.04"
+            style="
+              background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/F1_circuits_2014-2018_-_Circuit_de_Spa-Francorchamps_%28version_2%29.svg/1600px-F1_circuits_2014-2018_-_Circuit_de_Spa-Francorchamps_%28version_2%29.svg.png);
+            "
+          ></div>
+          <div
+            class="circuits-hero__layer circuits-hero__layer--2"
+            data-parallax-band="0.07"
+            style="
+              background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Circuit_Monaco.svg/1200px-Circuit_Monaco.svg.png);
+            "
+          ></div>
+          <div class="circuits-hero__veil"></div>
+        </div>
+        <div class="container circuits-hero__content">
+          <p class="section__label reveal circuits-hero__eyebrow">Race weekend guide</p>
+          <h1 id="circuits-hero-title" class="circuits-hero__title reveal reveal-delay-1" data-split>
+            The world’s greatest circuits
+          </h1>
+          <p class="circuits-hero__lead reveal reveal-delay-2">
+            Explore layouts from Wikimedia Commons, aerial context, and strategist-grade notes — lap
+            records, weather character, overtaking pockets, and moments etched into Grand Prix lore.
+          </p>
+          <div class="circuits-hero__actions reveal reveal-delay-3">
+            <a class="btn btn--primary" href="#circuits-grid">Browse grid</a>
+            <a class="btn btn--ghost" href="index.html#legendary-circuits">Legendary ten</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="circuits-grid">
+        <p class="section__label reveal">World tour</p>
+        <h2 class="section__title reveal reveal-delay-1">Major Formula 1 venues</h2>
+        <p class="section__lead reveal reveal-delay-2 mb-2">
+          Select a circuit for an expanded briefing — track map, aerial photography, lap record,
+          weather tendencies, overtaking zones, and history highlights.
+        </p>
+        <div class="circuits-grid" data-circuits-grid></div>
+      </section>
+    </main>
+
+    <div
+      class="circuit-modal"
+      data-circuit-modal
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="circuit-modal-title"
+    >
+      <div class="circuit-modal__backdrop" data-circuit-modal-close tabindex="-1"></div>
+      <div class="circuit-modal__panel glass">
+        <button type="button" class="circuit-modal__close" data-circuit-modal-close aria-label="Close">
+          <span aria-hidden="true">×</span>
+        </button>
+        <div class="circuit-modal__scroll">
+          <header class="circuit-modal__header">
+            <p class="circuit-modal__flag" data-modal-flag aria-hidden="true"></p>
+            <div>
+              <h2 id="circuit-modal-title" class="circuit-modal__title" data-modal-title></h2>
+              <p class="circuit-modal__meta" data-modal-location></p>
+            </div>
+          </header>
+
+          <div class="circuit-modal__grid">
+            <div class="circuit-modal__map-wrap">
+              <div class="circuit-modal__map-glow" aria-hidden="true"></div>
+              <img class="circuit-modal__map lazy" alt="" data-modal-map width="900" height="600" loading="lazy" decoding="async" />
+            </div>
+            <figure class="circuit-modal__photo">
+              <img class="lazy" alt="" data-modal-photo width="1200" height="800" loading="lazy" decoding="async" />
+            </figure>
+          </div>
+
+          <dl class="circuit-modal__facts">
+            <div class="circuit-modal__fact">
+              <dt>Length</dt>
+              <dd data-modal-length></dd>
+            </div>
+            <div class="circuit-modal__fact">
+              <dt>Race laps</dt>
+              <dd data-modal-laps></dd>
+            </div>
+            <div class="circuit-modal__fact">
+              <dt>First Grand Prix</dt>
+              <dd data-modal-first></dd>
+            </div>
+          </dl>
+
+          <div class="circuit-modal__sections">
+            <section class="circuit-modal__block glass glass--inner">
+              <h3>Lap record</h3>
+              <p data-modal-record></p>
+            </section>
+            <section class="circuit-modal__block glass glass--inner">
+              <h3>Weather</h3>
+              <p data-modal-weather></p>
+            </section>
+            <section class="circuit-modal__block glass glass--inner">
+              <h3>Best overtaking zones</h3>
+              <ul data-modal-overtaking class="circuit-modal__list"></ul>
+            </section>
+            <section class="circuit-modal__block glass glass--inner">
+              <h3>Historical moments</h3>
+              <ul data-modal-history class="circuit-modal__list"></ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__grid">
+          <div>
+            <div class="site-footer__brand">F<span>1</span></div>
+            <p class="site-footer__copy">
+              A cinematic showcase experience. Not affiliated with Formula 1® or the FIA. For
+              demonstration purposes.
+            </p>
+          </div>
+          <div>
+            <h4>Series</h4>
+            <ul>
+              <li><a href="calendar.html">Calendar</a></li>
+              <li><a href="circuits.html">Circuits</a></li>
+              <li><a href="teams.html">Teams</a></li>
+              <li><a href="drivers.html">Drivers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Universe</h4>
+            <ul>
+              <li><a href="technology.html">Technology</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="history.html">History</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="contact.html">Fan Zone</a></li>
+              <li><a href="contact.html#newsletter">Newsletter</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="site-footer__bottom">
+          <span>© 2026 F1 Showcase</span>
+          <span>Designed for speed</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="circuits-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
